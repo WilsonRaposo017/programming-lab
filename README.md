@@ -1,117 +1,53 @@
-# 🚀 Wilson Raposo | Projetos
+# Laboratório de Projectos
 
-> **Código é prática. Evolução é disciplina.**
+Este repositório reúne experiências práticas de programação e desenvolvimento web feitas em diferentes fases de aprendizagem.
 
-Este repositório é o meu laboratório de desenvolvimento.
+O conteúdo não é uma única aplicação. Cada pasta representa um projecto independente, com objectivos e tecnologias próprios.
 
-Aqui reúno projetos, experiências, exercícios e aplicações construídas ao longo da minha jornada de aprendizagem em programação e tecnologia.
+## Projectos identificados
 
-Mais do que armazenar código, este espaço documenta um processo: **aprender, construir, testar, errar, corrigir e evoluir.**
+### 1. Página de apresentação / experiência visual
+**Pasta:** `projeto001/`
 
----
+Uma página web de apresentação com identidade visual escura, navegação, secção principal, elementos gráficos e adaptação a diferentes tamanhos de ecrã. O código consultado contém HTML e CSS incorporado no próprio ficheiro.
 
-## 🧠 Áreas de Desenvolvimento
+**Objectivo:** praticar composição visual, estrutura de uma página e estilos de interface.
 
-### 🎨 Front-End
+### 2. Calculadora de sucessões
+**Pasta:** `projeto002/`
 
-**HTML5 · CSS3 · JavaScript**
+Aplicação web para introduzir três fracções e verificar relações de Progressão Aritmética (PA) ou Progressão Geométrica (PG). A versão identificada está em `projeto-v1.0/` e utiliza um formulário HTML que envia os valores para um script PHP.
 
-Criação de interfaces web, páginas interativas, layouts responsivos e experiências digitais.
+**Tecnologias identificadas:** HTML, CSS, JavaScript e PHP.
 
-### ⚙️ Back-End
+### 3. Morgan & Lior: Nosso Universo
+**Pasta:** `morgan-e-lior-site/project/`
 
-**PHP · Java · Python · Node.js**
+Site pessoal interactivo com uma página principal, estilos próprios e lógica em JavaScript. A documentação interna descreve elementos como contador, quiz, carrosséis, galeria, jardim e música de fundo.
 
-Lógica de aplicações, processamento de dados, APIs e desenvolvimento de funcionalidades no lado do servidor.
+Os conteúdos editáveis estão organizados em ficheiros JavaScript separados dos estilos e da lógica da interface.
 
-### 🤖 Automação
+### 4. Criativos Manager: versão local experimental
+**Pasta:** `Criativos Manager/`
 
-**Python · Batch · PowerShell**
+Protótipo local de gestão comercial, feito com HTML, CSS e JavaScript. Inclui interface de acesso demonstrativa, painel, clientes, serviços, documentos, pagamentos, auditoria e configurações.
 
-Scripts e ferramentas para automatizar tarefas, reduzir trabalho repetitivo e explorar soluções práticas para problemas do dia a dia.
+Os dados são guardados no `localStorage` do navegador. O acesso demonstrativo não constitui autenticação segura e esta versão não tem servidor nem base de dados central. Os documentos PDF são comerciais e não têm validade fiscal declarada.
 
-### 💻 Programação & Algoritmos
+**Nota de segurança:** não utilizar dados reais ou palavras-passe pessoais nesta demonstração. As credenciais de teste devem ser alteradas ou removidas antes de qualquer partilha pública.
 
-**C · C++ · C# · Java · Python**
+## Como explorar
 
-Fundamentos de programação, lógica, estruturas de dados, algoritmos, resolução de problemas e desenvolvimento de aplicações.
+Cada projecto deve ser aberto a partir da sua própria pasta. Alguns precisam de um servidor local ou de um ambiente específico para funcionar correctamente.
 
-### 🖥️ Sistemas & Tecnologia
+Antes de executar um projecto, consulta os ficheiros de documentação existentes na respectiva pasta.
 
-**Windows · Linux · Redes · Git**
+## Estado do repositório
 
-Exploração de sistemas operativos, redes de computadores, ferramentas de desenvolvimento, controle de versão e infraestrutura tecnológica.
+Este é um laboratório de aprendizagem e arquivo de experiências. Alguns projectos podem estar incompletos, conter versões antigas ou precisar de revisão. A documentação será melhorada à medida que cada projecto for testado e organizado.
 
----
+## Autor
 
-## 📂 Projetos
+**Wilson Raposo Mbala**
 
-Cada projeto representa uma etapa diferente do meu desenvolvimento técnico.
-
-### 🔹 Projeto 01
-
-<a href="projeto001/index.html" target="_blank">**Acessar projeto →**</a>
-
-Primeiros experimentos e aplicações desenvolvidos durante o processo de aprendizagem.
-
-### 🔹 Projeto 02
-
-<a href="projeto002/projeto-v1.0/index.html" target="_blank">**Acessar projeto →**</a>
-
-Uma evolução dos projetos anteriores, explorando novas ideias e técnicas de desenvolvimento.
-
-### 🔹 Projeto 03
-
-<a href="projeto003/index.html" target="_blank">**Acessar projeto →**</a>
-
-Experiência prática na construção de uma aplicação web.
-
-### 🌍 Nosso Mundo
-
-<a href="mundo.html" target="_blank">**Explorar projeto →**</a>
-
-Projeto experimental focado em interação, criatividade e desenvolvimento web.
-
-### ❤️ Nosso Mundo
-
-<a href="morgan-e-lior-site/project/index.html" target="_blank">**Explorar projeto →**</a>
-
-Projeto web desenvolvido como uma experiência digital interativa e pessoal.
-
----
-
-## 🎯 Objetivo
-
-Transformar conhecimento teórico em prática.
-
-Este repositório existe para acompanhar minha evolução como desenvolvedor, registrar aquilo que estou aprendendo e, principalmente, **construir em vez de apenas estudar.**
-
-Meu objetivo não é dominar tudo de uma vez.
-
-É compreender os fundamentos, criar projetos reais, identificar minhas limitações e melhorar continuamente.
-
-> **Aprender → Construir → Testar → Corrigir → Evoluir.**
-
----
-
-## 📈 Em constante evolução
-
-Novos projetos, tecnologias e experimentos serão adicionados conforme avanço nos meus estudos.
-
-O código pode mudar.
-
-A abordagem pode mudar.
-
-Os projetos podem até ser refeitos.
-
-**A evolução é justamente essa.**
-
----
-
-## 🔗 Conecte-se
-
-**GitHub:** [WilsonRaposo017](https://github.com/WilsonRaposo017)
-
----
-
-> *“Não quero apenas aprender a programar. Quero aprender a transformar problemas em soluções.”*
+[Perfil GitHub](https://github.com/WilsonRaposo017)
