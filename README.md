@@ -1,53 +1,48 @@
-# Laboratório de Projectos
+# Laboratório de Programação
 
-Este repositório reúne experiências práticas de programação e desenvolvimento web feitas em diferentes fases de aprendizagem.
+Repositório de experiências práticas desenvolvidas durante o estudo de programação e desenvolvimento web. Cada pasta representa um exercício ou projecto independente; este repositório não é uma única aplicação.
 
-O conteúdo não é uma única aplicação. Cada pasta representa um projecto independente, com objectivos e tecnologias próprios.
+## Projectos incluídos
 
-## Projectos identificados
-
-### 1. Página de apresentação / experiência visual
+### 1. Página de apresentação
 **Pasta:** `projeto001/`
 
-Uma página web de apresentação com identidade visual escura, navegação, secção principal, elementos gráficos e adaptação a diferentes tamanhos de ecrã. O código consultado contém HTML e CSS incorporado no próprio ficheiro.
+Página web experimental para praticar estrutura HTML, composição de interface, navegação e estilos CSS.
 
-**Objectivo:** praticar composição visual, estrutura de uma página e estilos de interface.
-
-### 2. Calculadora de sucessões
+### 2. Calculadora de sucessões matemáticas
 **Pasta:** `projeto002/`
 
-Aplicação web para introduzir três fracções e verificar relações de Progressão Aritmética (PA) ou Progressão Geométrica (PG). A versão identificada está em `projeto-v1.0/` e utiliza um formulário HTML que envia os valores para um script PHP.
+Ferramenta web para introduzir valores e verificar relações de Progressão Aritmética (PA) e Progressão Geométrica (PG). A versão documentada utiliza HTML, CSS, JavaScript e PHP.
 
-**Tecnologias identificadas:** HTML, CSS, JavaScript e PHP.
-
-### 3. Morgan & Lior: Nosso Universo
+### 3. Morgan & Lior — Nosso Universo
 **Pasta:** `morgan-e-lior-site/project/`
 
-Site pessoal interactivo com uma página principal, estilos próprios e lógica em JavaScript. A documentação interna descreve elementos como contador, quiz, carrosséis, galeria, jardim e música de fundo.
+Site pessoal interactivo com contador, questionário, carrosséis e galeria. É um projecto independente de prática de interfaces e JavaScript.
 
-Os conteúdos editáveis estão organizados em ficheiros JavaScript separados dos estilos e da lógica da interface.
-
-### 4. Criativos Manager: versão local experimental
+### 4. Criativos Manager — protótipo local
 **Pasta:** `Criativos Manager/`
 
-Protótipo local de gestão comercial, feito com HTML, CSS e JavaScript. Inclui interface de acesso demonstrativa, painel, clientes, serviços, documentos, pagamentos, auditoria e configurações.
+Protótipo experimental de gestão comercial com clientes, serviços, documentos e pagamentos. Esta versão guarda dados no `localStorage`; não possui autenticação segura nem servidor central. Não utilizar dados reais.
 
-Os dados são guardados no `localStorage` do navegador. O acesso demonstrativo não constitui autenticação segura e esta versão não tem servidor nem base de dados central. Os documentos PDF são comerciais e não têm validade fiscal declarada.
+Os documentos gerados nesta versão são demonstrações comerciais e não têm validade fiscal declarada.
 
-**Nota de segurança:** não utilizar dados reais ou palavras-passe pessoais nesta demonstração. As credenciais de teste devem ser alteradas ou removidas antes de qualquer partilha pública.
+## Tecnologias
 
-## Como explorar
+- HTML5 e CSS3
+- JavaScript
+- PHP
+- Armazenamento local no navegador (`localStorage`)
 
-Cada projecto deve ser aberto a partir da sua própria pasta. Alguns precisam de um servidor local ou de um ambiente específico para funcionar correctamente.
+As tecnologias variam conforme a pasta. Consulte os ficheiros de cada exercício antes de executar.
 
-Antes de executar um projecto, consulta os ficheiros de documentação existentes na respectiva pasta.
+## Executar
 
-## Estado do repositório
+Abra a pasta do projecto pretendido. Para exercícios com PHP, utilize um ambiente local com servidor PHP, como XAMPP, e aceda através de `localhost`.
 
-Este é um laboratório de aprendizagem e arquivo de experiências. Alguns projectos podem estar incompletos, conter versões antigas ou precisar de revisão. A documentação será melhorada à medida que cada projecto for testado e organizado.
+## Estado
+
+**Laboratório de aprendizagem.** Os exemplos representam diferentes fases de estudo; alguns podem estar incompletos ou exigir actualização. Não são apresentados como produtos prontos para produção.
 
 ## Autor
 
-**Wilson Raposo Mbala**
-
-[Perfil GitHub](https://github.com/WilsonRaposo017)
+Wilson Raposo Mbala · [GitHub](https://github.com/WilsonRaposo017)
